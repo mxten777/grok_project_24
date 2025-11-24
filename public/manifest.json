@@ -1,0 +1,22 @@
+{
+  "name": "바이브 오더",
+  "short_name": "VibeOrder",
+  "description": "시니어 친화형 음성 주문 시스템",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "lifestyle"],
+  "lang": "ko-KR",
+  "dir": "ltr"
+}

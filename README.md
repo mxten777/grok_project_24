@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 바이브 오더 (Vibe Order)
 
-## Getting Started
+시니어 친화형 음성 주문 시스템 - 완전체 버전 ✨
 
-First, run the development server:
+프리미엄 UI/UX와 PWA 기능을 갖춘 차세대 음성 주문 플랫폼
+
+## ✨ 완전 구현된 기능들
+
+- **🎤 음성 주문**: Web Speech API를 활용한 자연스러운 음성 인식
+- **🔢 수량 파싱**: "아메리카노 두 개"처럼 한국어 수량 자동 인식
+- **🎨 프리미엄 UI**: 그라데이션 배경, Framer Motion 애니메이션, Lucide 아이콘
+- **📚 주문 히스토리**: localStorage에 최근 10개 주문 내역 영구 저장
+- **🌙 다크 모드**: 한 번의 클릭으로 완전한 라이트/다크 모드 전환
+- **📂 메뉴 카테고리**: 커피와 음식으로 분류된 직관적 탭 인터페이스
+- **📱 반응형 디자인**: 모바일/태블릿/데스크톱 완벽 최적화
+- **🔔 토스트 알림**: React Hot Toast를 활용한 실시간 사용자 피드백
+- **♿ 접근성**: 큰 폰트, 고대비, 시니어 친화적 디자인
+- **📱 PWA 지원**: 오프라인 모드, 앱 설치, Service Worker 캐싱
+- **🌐 다국어 지원**: 한국어/영어 실시간 토글 (UI + 음성 인식/합성)
+- **🎯 음성 피드백**: Web Speech Synthesis로 주문 완료 안내
+
+## 🛠️ 기술 스택
+
+- **Frontend**: Next.js 16 (App Router), React 19, TypeScript
+- **Styling**: Tailwind CSS 3.4.x (다크 모드 지원)
+- **Animations**: Framer Motion (부드러운 모션 디자인)
+- **Icons**: Lucide React (일관된 아이콘 시스템)
+- **Notifications**: React Hot Toast (사용자 피드백)
+- **Voice**: Web Speech API (인식 + 합성)
+- **PWA**: Service Worker, Web App Manifest
+- **Storage**: localStorage (클라이언트 사이드 데이터)
+
+## 🚀 시작하기
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+브라우저에서 http://localhost:3000 접속
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎯 사용 방법
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 기본 사용법
+1. **마이크 권한 허용**: 브라우저에서 마이크 접근 권한을 승인
+2. **언어 선택**: 우상단 KO/EN 버튼으로 한국어/영어 전환
+3. **음성 주문 시작**: "음성으로 주문하기" 버튼 클릭
+4. **메뉴 주문**: 메뉴 이름 말하기 (예: "아메리카노 두 개 주세요")
+5. **주문 관리**: 수량 조절 버튼으로 +/-, 휴지통으로 삭제
+6. **주문 완료**: "주문하기" 버튼으로 최종 확정
 
-## Learn More
+### 고급 기능
+- **다크 모드**: 달/해 아이콘으로 테마 전환
+- **카테고리 탐색**: 커피/음식 탭으로 메뉴 필터링
+- **히스토리 확인**: 하단의 주문 히스토리에서 이전 주문 조회
+- **PWA 설치**: 브라우저에서 "앱 설치" 옵션으로 네이티브 앱화
 
-To learn more about Next.js, take a look at the following resources:
+### 음성 명령어 예시
+- "아메리카노 한 개" → 수량 1개 추가
+- "카페라테 세 개" → 수량 3개 추가
+- "샌드위치 두 개 케이크 한 개" → 여러 메뉴 동시 주문
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📱 브라우저 지원
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Chrome/Edge: 완전 지원
+- Firefox: 부분 지원
+- Safari: 제한적 지원
 
-## Deploy on Vercel
+## 🎨 UI/UX 특징
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **프리미엄 디자인**: 그라데이션 배경과 버튼으로 고급스러운 외관
+- **부드러운 애니메이션**: Framer Motion으로 모든 인터랙션에 모션 적용
+- **시각적 계층화**: 아이콘과 색상으로 직관적인 정보 전달
+- **완전한 다크 모드**: 시스템 테마와 연동되는 완벽한 어두운 테마
+- **모션 디자인**: 사용자 행동에 반응하는 마이크로 인터랙션
+- **접근성 우선**: WCAG 가이드라인 준수, 시니어 사용자 최적화
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔧 개발자 노트
+
+### 필수 설정
+- **Tailwind CSS**: `content` 설정에 모든 컴포넌트 경로 포함 필수
+- **HTTPS 요구사항**: 마이크 권한은 HTTPS 또는 localhost에서만 작동
+- **브라우저 호환성**: Speech API는 브라우저별로 구현이 다를 수 있음
+
+### 아키텍처 특징
+- **컴포넌트 기반**: 재사용 가능한 React 컴포넌트 구조
+- **TypeScript 엄격 모드**: 타입 안전성과 개발자 경험 향상
+- **클라이언트 사이드 저장소**: localStorage를 활용한 영구 데이터 저장
+- **PWA 지원**: Service Worker를 통한 오프라인 기능
+
+### 성능 최적화
+- **코드 스플리팅**: Next.js 자동 코드 분할
+- **이미지 최적화**: SVG 아이콘으로 다양한 크기 지원
+- **번들 최적화**: 트리 쉐이킹으로 불필요한 코드 제거
+
+## 📈 프로젝트 상태
+
+### ✅ 완료된 기능 (100%)
+- [x] 음성 주문 시스템
+- [x] 수량 파싱 및 주문 관리
+- [x] 프리미엄 UI/UX 디자인
+- [x] 다크 모드 지원
+- [x] 메뉴 카테고리화
+- [x] 주문 히스토리 저장
+- [x] PWA 기능 (오프라인 + 앱 설치)
+- [x] 다국어 지원 (한국어/영어)
+- [x] 음성 피드백 (TTS)
+- [x] 접근성 최적화
+
+### 🚀 향후 확장 가능성
+- **모바일 앱**: React Native로 네이티브 앱 개발
+- **클라우드 통합**: 주문 데이터 서버 저장
+- **사용자 계정**: 개인화된 메뉴와 히스토리
+- **실시간 협업**: 여러 사용자 동시 주문
+- **AI 추천**: 주문 패턴 기반 메뉴 추천
+- **분석 대시보드**: 주문 통계 및 인사이트
+
+---
+
+## 📄 라이선스
+
+이 프로젝트는 MIT 라이선스로 배포됩니다.
+
+## 🤝 기여
+
+기능 개선, 버그 수정, 문서화 등 모든 기여를 환영합니다!
